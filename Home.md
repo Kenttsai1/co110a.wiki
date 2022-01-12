@@ -1,3 +1,5 @@
+## 不是原創，電路圖與程式參考網路和同學的
+
 [第一週](第一週.md)
 
 [第二週](https://github.com/Kenttsai1/co110a/blob/master/week2.md)
