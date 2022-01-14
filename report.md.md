@@ -29,3 +29,10 @@ x86 處理器 RISC-V 處理器
 RISC-V的基本指令集RV32I只有47條指令，而且是永遠不再改變的。而x86和ARM的指令集則變得越來越複雜，x86指令集40年來已經從最初的80條指令增加到超過1,400條，
 而ARM自誕生30年來也增加到1,200條指令。x86和ARM都在以平均每個月增加2條新指令的速度成長。
 ```
+
+### 資料來源
+```
+https://www.edntaiwan.com/20181211nt31-analysis-the-wave-of-risc-v-processor/
+
+https://www.slideshare.net/ccckmit/ss-85466673
+```
